@@ -26,6 +26,7 @@ import AloDemo from "./pages/AloDemo";
 import AloApp from "./pages/AloApp";
 import AloProductDemo from "./pages/AloProductDemo";
 import MalbonDemo from "./pages/MalbonDemo";
+import TryOnWidgetDemo from "./pages/TryOnWidgetDemo";
 import AvatarGeneration from "./pages/AvatarGeneration";
 import TryOnGeneration from "./pages/TryOnGeneration";
 import VirtualFittingRoom from "./pages/VirtualFittingRoom";
@@ -67,6 +68,7 @@ const App = () => (
               <Route path="/alo-app" element={<AloApp />} />
               <Route path="/alo-product" element={<AloProductDemo />} />
               <Route path="/malbon-demo" element={<MalbonDemo />} />
+              <Route path="/tryon-widget-demo" element={<TryOnWidgetDemo />} />
               <Route path="/avatar-generation" element={<AvatarGeneration />} />
               <Route path="/tryon-generation" element={<TryOnGeneration />} />
               <Route path="/virtual-fitting-room" element={<VirtualFittingRoom />} />
